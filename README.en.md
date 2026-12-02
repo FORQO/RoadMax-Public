@@ -6,11 +6,11 @@ RoadMax is an offline whiteboard for Windows and macOS. Keep your notes, PDFs an
 
 | RoadMax downloads | How to open it |
 | --- | --- |
-| [Windows 10/11 · x64 Portable · 2.4.1](https://github.com/FORQO/RoadMax-Public/releases/download/v2.4.1/RoadMax-Portable-2.4.1.exe) | Run the EXE. |
+| [Windows 10/11 · x64 Portable · 2.5.7](https://github.com/FORQO/RoadMax-Public/releases/download/v2.5.7/RoadMax-Portable-2.5.7.exe) | Run the EXE. |
 | [macOS 13+ · Apple Silicon · archived 2.4.0](https://github.com/FORQO/RoadMax-Public/releases/download/v2.4.0/RoadMax-2.4.0-macOS-arm64.dmg) | Open the DMG and drag RoadMax into Applications. |
 | [macOS 13+ · Intel · archived 2.4.0](https://github.com/FORQO/RoadMax-Public/releases/download/v2.4.0/RoadMax-2.4.0-macOS-x64.dmg) | Open the DMG and drag RoadMax into Applications. |
 
-**Windows 2.4.1** returns to the 2.3.24 line with paper stickers, a startup-only splash and a centered PDF close button. OCR and linked PDF quotations from 2.4.0 are not included. Back up your projects and test a copy before switching. There are no new macOS binaries.
+Before updating, back up your work, restore any boards you want to keep from the trash, and quit RoadMax. Boards already in the trash for 30 days or more are removed on launch. For locked projects the check runs when you unlock them.
 
 On a Mac, **About This Mac** shows whether you have an Apple chip or an Intel processor. The Windows executable is unsigned and the Mac builds are distributed without Apple notarization. To update, back up your work and quit the earlier version first. [Latest release and SHA-256 checksums](https://github.com/FORQO/RoadMax-Public/releases/latest)
 
@@ -26,14 +26,16 @@ To choose a language, open **Language** (or **Язык**), select **English** or
 2. In RoadMax, choose **File → Open RoadMax project…** and select `one-street-en.roadmax` from the archive.
 3. Add a photo or PDF next to **Source material**. Write down a detail you noticed and draw an arrow from the note to its source.
 
-## What’s new in 2.4.0
+## What’s new in Windows 2.5.7
 
-- In a PDF, select a passage and choose **Quote to board**. The card links back to its source page. **Beside board** keeps the PDF and canvas open together.
-- In the library, open a project and search for words in its documents. A PDF match points to a page and a DOCX match points to a paragraph. Turn on **Recognize scans (OCR)** to search printed English and Russian text in scanned PDF pages offline. This setting starts off for new profiles.
-- **File → Show current project folder** opens the folder containing `Project.roadmax`, the boards and attachments. RoadMax writes current working files to `Files/<board name>`. If you edit a file in another app, RoadMax preserves that copy. Import it explicitly to use those external edits on the board. To continue on another computer, close RoadMax and copy the whole project folder.
-- Export a board, selection or named area as a standalone HTML file. Original attachments are included only when you select them.
+- **Password protection.** Use the ⋮ menu on a project or board to set a password. RoadMax encrypts boards and attachments and creates an encrypted backup. Keep the recovery key separately.
+- **Sharper images and steadier zoom.** Zoom in to see details from the original photo or screenshot, including on existing boards. Crops, rotations and annotations stay in place. Grid dots keep their on-screen size as you zoom.
+- **Library and templates.** Nested folders are easier to distinguish in the sidebar. Select several projects or boards at once. Eight editable example templates and seven preset sticky-note colors are included.
+- **30-day trash.** See the time left to restore each board, or select several boards and confirm permanent deletion. Attachments used by other boards are preserved.
 
-## Screenshots
+![RoadMax 2.5.7 trash showing the time remaining for each board](assets/screenshots/2.5.7/trash-ru.png)
+
+## Archived 2.4.0 screenshots
 
 | View | Light theme | Dark theme |
 | --- | --- | --- |
@@ -48,7 +50,7 @@ To choose a language, open **Language** (or **Язык**), select **English** or
 
 [Compare line and dot grids in both themes](assets/screenshots/2.4.0/en/grid.webp). Lines are on the left and dots on the right.
 
-## Follow a quote back to its source
+## Archived 2.4.0 example for Mac — follow a quote back to its source
 
 [Try the interactive board on the website](https://roadmax.dskforge.com/#interactive-board) or [download the example project and PDF](https://github.com/FORQO/RoadMax-Public/raw/c14cd882f7a3f6a7f166b4e3315a1a7a7ea2bd24/examples/north-quay-quote-2.4.0.zip). Extract the whole ZIP, keep the `Attachments` folder next to `North Quay field notes.roadmax`, and open the project in RoadMax 2.4.0. The quote about a sign points to page 2 of the field notes.
 
@@ -56,7 +58,7 @@ To share your own board, choose **File → Export interactive HTML…**. Choose 
 
 ## Working with your own files
 
-You can annotate PDFs and images and edit supported XLSX, CSV, TSV and DOCX files. Complex Office documents can open read-only. Project search can recognize printed Russian and English text on scanned PDF pages. Selecting text in the PDF viewer requires a text layer. RoadMax keeps original attachments separately from edited versions.
+You can annotate PDFs and images and edit supported XLSX, CSV, TSV and DOCX files. Complex Office documents can open read-only. Scan recognition and linked PDF quotations belong to the archived 2.4.0 release. Selecting text in the PDF viewer requires a text layer. RoadMax keeps original attachments separately from edited versions.
 
 To move a board to another computer, choose **File → Save project to folder…** and copy the entire exported folder, including its attachments. Open the `.roadmax` file on the other computer.
 

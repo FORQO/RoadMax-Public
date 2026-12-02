@@ -1,16 +1,16 @@
 {
-  "version": "2.4.1",
-  "portableSha256": "b2de777934d4e83c158185fe9fe96a3e7f57e9a8e160f0ed94300603c28ddfbe",
+  "version": "2.5.7",
+  "portableSha256": "adeefe8ec6741459ab4ae0e621fa9b1a466248e72743dc693d4b2db5337659a6",
   "assets": [
     {
-      "name": "RoadMax-Portable-2.4.1.exe",
-      "bytes": 139605071,
-      "sha256": "b2de777934d4e83c158185fe9fe96a3e7f57e9a8e160f0ed94300603c28ddfbe"
+      "name": "RoadMax-Portable-2.5.7.exe",
+      "bytes": 139682499,
+      "sha256": "adeefe8ec6741459ab4ae0e621fa9b1a466248e72743dc693d4b2db5337659a6"
     },
     {
       "name": "SHA256SUMS.txt",
       "bytes": 93,
-      "sha256": "cc5f92fd45da1ed02774e5a72bd322ecb79510ad197477a7470b4913f79e6cf2"
+      "sha256": "0a49cd23e9e7c65c8b528cfa300fdace2479ef8a32903ee4de041e0a963eee73"
     }
   ]
 }
